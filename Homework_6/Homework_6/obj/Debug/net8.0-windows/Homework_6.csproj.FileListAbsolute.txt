@@ -1,0 +1,16 @@
+D:\College\OPAM\Homework_6\Homework_6\obj\Debug\net8.0-windows\Homework_6.Form1.resources
+D:\College\OPAM\Homework_6\Homework_6\obj\Debug\net8.0-windows\Homework_6.csproj.GenerateResource.cache
+D:\College\OPAM\Homework_6\Homework_6\obj\Debug\net8.0-windows\Homework_6.GeneratedMSBuildEditorConfig.editorconfig
+D:\College\OPAM\Homework_6\Homework_6\obj\Debug\net8.0-windows\Homework_6.AssemblyInfoInputs.cache
+D:\College\OPAM\Homework_6\Homework_6\obj\Debug\net8.0-windows\Homework_6.AssemblyInfo.cs
+D:\College\OPAM\Homework_6\Homework_6\obj\Debug\net8.0-windows\Homework_6.csproj.CoreCompileInputs.cache
+D:\College\OPAM\Homework_6\Homework_6\bin\Debug\net8.0-windows\Homework_6.exe
+D:\College\OPAM\Homework_6\Homework_6\bin\Debug\net8.0-windows\Homework_6.deps.json
+D:\College\OPAM\Homework_6\Homework_6\bin\Debug\net8.0-windows\Homework_6.runtimeconfig.json
+D:\College\OPAM\Homework_6\Homework_6\bin\Debug\net8.0-windows\Homework_6.dll
+D:\College\OPAM\Homework_6\Homework_6\bin\Debug\net8.0-windows\Homework_6.pdb
+D:\College\OPAM\Homework_6\Homework_6\obj\Debug\net8.0-windows\Homework_6.dll
+D:\College\OPAM\Homework_6\Homework_6\obj\Debug\net8.0-windows\refint\Homework_6.dll
+D:\College\OPAM\Homework_6\Homework_6\obj\Debug\net8.0-windows\Homework_6.pdb
+D:\College\OPAM\Homework_6\Homework_6\obj\Debug\net8.0-windows\Homework_6.genruntimeconfig.cache
+D:\College\OPAM\Homework_6\Homework_6\obj\Debug\net8.0-windows\ref\Homework_6.dll
